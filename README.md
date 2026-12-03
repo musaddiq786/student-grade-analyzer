@@ -85,8 +85,8 @@ Class Summary
 ## Project Structure
 ```
 student-grade-analyzer/
-â”œâ”€â”€ main.py            # All program code
-â”œâ”€â”€ README.md          # This file
-â”œâ”€â”€ requirements.txt   # No dependencies
-â””â”€â”€ .gitignore         # Files Git should ignore
+├── main.py            # All program code
+├── README.md          # This file
+├── requirements.txt   # No dependencies
+└── .gitignore         # Files Git should ignore
 ```
